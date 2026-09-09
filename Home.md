@@ -1,4 +1,4 @@
-# a2ml-ecosystem
+# .deed-ecosystem
 
 Coordination hub for implementations, tooling, CI integrations, examples and conformance fixtures of the **A2ML** format.
 
